@@ -1374,5 +1374,18 @@
     "price_at_check": 1.083,
     "price_source": "current",
     "threshold_used": 18.9
+  },
+  "20261204_1010_morning": {
+    "timestamp": "2026-12-04T10:10:43.578065+03:30",
+    "date": "2026-12-04",
+    "slot": "morning",
+    "session": "لندن",
+    "direction": "نزولی",
+    "confidence": "متوسط",
+    "price_at_prediction": 1.0811,
+    "has_news": true,
+    "verified": false,
+    "result": null,
+    "price_change_pips": null
   }
 }
