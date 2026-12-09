@@ -1464,8 +1464,11 @@
     "confidence": "پایین",
     "price_at_prediction": 1.0875,
     "has_news": true,
-    "verified": false,
-    "result": null,
-    "price_change_pips": null
+    "verified": true,
+    "result": "neutral",
+    "price_change_pips": 0.5,
+    "price_at_check": 1.08755,
+    "price_source": "close",
+    "threshold_used": 19.6
   }
 }
