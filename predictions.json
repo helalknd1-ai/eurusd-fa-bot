@@ -1448,6 +1448,22 @@
     "confidence": "متوسط",
     "price_at_prediction": 1.086,
     "has_news": true,
+    "verified": true,
+    "result": "neutral",
+    "price_change_pips": 15.0,
+    "price_at_check": 1.0875,
+    "price_source": "current",
+    "threshold_used": 19.2
+  },
+  "20261209_1600_us_preopen": {
+    "timestamp": "2026-12-09T16:00:50.946889+03:30",
+    "date": "2026-12-09",
+    "slot": "us_preopen",
+    "session": "آمریکا",
+    "direction": "خنثی",
+    "confidence": "پایین",
+    "price_at_prediction": 1.0875,
+    "has_news": true,
     "verified": false,
     "result": null,
     "price_change_pips": null
